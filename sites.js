@@ -14,6 +14,8 @@ const S = {
   macaron: { title: '마카롱 타자연습', repo: 'macaron-typing-V2', tag: '연습', desc: '한글·영어 자리 익히기와 긴 글 타자', icon: 'keyboard' },
   koko: { title: '코코의 코드 탐험', repo: 'koko-code', tag: '3D 게임', desc: '네모 상자 코코와 블록 기차로 사계절 섬 50단계를 여행하는 코딩 게임 (1~2학년)', icon: 'robot' },
   dotori: { title: '도토리 코딩', repo: 'block-class', tag: '수업', desc: '블록을 끼워 맞추며 엔트리 코딩 배우기 (2학년)', icon: 'acorn' },
+  world: { title: '3D 세상 만들기', repo: 'world-maker', url: BASE + 'world-maker/', tag: '3D 만들기', desc: '동물·공룡·우주선을 놓아 나만의 3D 세상을 꾸미고, 사진을 찍어 선생님께 보내기', icon: 'globe' },
+  story: { title: '4컷 동화 만들기', repo: 'world-maker', url: BASE + 'world-maker/story.html', tag: '동화 만들기', desc: '네 장면을 꾸며 사진을 찍고, 이야기와 표지를 더해 동화책으로 보내기', icon: 'book' },
   craft: { title: '블록크래프트', repo: 'blockcraft', tag: '게임', desc: '3D 블록 세상을 짓고 탐험하는 게임', icon: 'cube' },
   joseon: { title: '블록크래프트 조선 탐험대', repo: 'blockcraft/joseon', tag: '퀘스트 게임', desc: '요괴가 사는 조선 땅 천년누리에서 6장 퀘스트를 풀고 이무기를 용으로 (약 40분)', icon: 'giwa' },
   craftCoding: { title: '블록크래프트 기초코딩', repo: 'blockcraft/coding', tag: '저학년 연습', desc: '걷기·점프·만들기를 블록 코딩으로 해 보기', icon: 'puzzle' },
@@ -29,6 +31,7 @@ const GROUPS = [
   ]},
   // 방과후 저학년 — 3월 순서: 마우스·키보드 → 그림판(크레용 스케치북) → 타자 → 코코 → (스크래치주니어) → 도토리
   { part: 'low', k: '#f5d87b', name: '블록 코딩·타자', note: '순서대로', sites: [S.playground, S.crayon, S.macaron, S.koko, S.dotori] },
+  { part: 'low', k: '#b5dcc6', name: '3D 세상 만들기', note: '꾸미고 이야기 짓기', sites: [S.world, S.story] },
   { part: 'low', k: '#f6bf98', name: '블록크래프트', note: '3D 블록 게임', sites: [S.craft, S.joseon, S.craftCoding] },
   // 방과후 고학년
   { part: 'high', k: '#b5dcc6', name: '파이썬 거북이', note: '', sites: [

@@ -43,8 +43,8 @@ header { position: relative; }
 .d-turtle, .d-cube, .d-loop { margin-right: calc(var(--push) * -1); }
 .wrap { position: relative; }
 html, body { overflow-x: hidden; }
-.doodle.tree { display: none; --m: calc((100vw - 1180px) / 2); right: calc(30px - var(--m)); bottom: 60px; width: min(240px, calc(var(--m) - 60px)); height: auto; aspect-ratio: 260 / 520; }
-@media (min-width: 1600px) { .doodle.tree { display: block; } }
+.doodle.tree { display: none; --m: calc((100vw - 1180px) / 2); right: calc(30px - var(--m)); bottom: 60px; width: min(240px, calc(var(--m) - 180px)); height: auto; aspect-ratio: 260 / 520; }
+@media (min-width: 1840px) { .doodle.tree { display: block; } }
 .doodle.side { display: none; }
 @media (min-width: 1560px) { .doodle.side { display: block; } }
 
@@ -75,6 +75,8 @@ h2 svg { position: absolute; left: 0; bottom: -10px; width: 100%; height: 10px; 
 h2 svg path { fill: none; stroke: var(--k); stroke-width: 3.5; stroke-linecap: round; opacity: .8; }
 h2 small { font-family: 'Pretendard'; font-size: 14px; color: var(--mist); margin-left: 10px; font-weight: 600; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px 18px; }
+/* 넓은 화면: 카드 크기(약 270px)는 그대로 두고 양옆으로 넓혀 한 줄에 다섯 개 */
+@media (min-width: 1456px) { #list { margin: 0 -144px; } .grid { grid-template-columns: repeat(5, 1fr); } }
 .card { position: relative; display: block; padding: 24px 20px 18px; background: #fbf9f1; color: #26332f; border-radius: 4px; text-decoration: none; box-shadow: 0 2px 0 rgba(0,0,0,.08), 0 8px 18px rgba(0,0,0,.25); transition: transform .15s; }
 .card::before { content: ''; position: absolute; top: -9px; left: 50%; width: 74px; height: 20px; margin-left: -37px; background: var(--k); opacity: .9; transform: rotate(-3deg); border-radius: 2px; }
 .card:nth-child(even)::before { transform: rotate(2.5deg); }
@@ -105,7 +107,7 @@ footer { color: var(--mist); }
 <div class="doodle side" style="right:-290px;top:300px;width:120px;height:170px;transform:rotate(6deg)"><svg viewBox="0 0 120 170"><g transform="translate(14,4)"><path d="M46.0 78.9 C6.6 49.3 3.3 26.3 19.7 13.1 C32.9 3.3 42.7 13.1 46.0 23.0 C49.3 13.1 59.1 3.3 72.3 13.1 C88.7 26.3 85.4 49.3 46.0 78.9 Z" stroke="#edb6c6" stroke-width="3.2"/></g>
 <path d="M60 84 l-5 8 h10 Z" stroke="#edb6c6" stroke-width="2.5"/><path d="M60 92 C70 110 50 124 62 140 S 56 160 64 168" stroke="#f8f7f2" stroke-width="2.2" opacity=".8"/>
 <path d="M34 26 q6 -8 14 -6" stroke="#f8f7f2" stroke-width="2.5" opacity=".8"/></svg></div>
-<div class="doodle side" style="right:-150px;top:280px;width:26px;height:26px;transform:rotate(0deg)"><svg viewBox="0 0 26 26"><path d="M13 1 Q14 12 25 13 Q14 14 13 25 Q12 14 1 13 Q12 12 13 1 Z" stroke="#f5d87b" stroke-width="2.5"/></svg></div>
+<div class="doodle side" style="right:-176px;top:270px;width:26px;height:26px;transform:rotate(0deg)"><svg viewBox="0 0 26 26"><path d="M13 1 Q14 12 25 13 Q14 14 13 25 Q12 14 1 13 Q12 12 13 1 Z" stroke="#f5d87b" stroke-width="2.5"/></svg></div>
 <div class="doodle side" style="right:-210px;top:560px;width:34px;height:30px;transform:rotate(-10deg)"><svg viewBox="0 0 34 30"><path d="M17.0 29.1 C2.4 18.2 1.2 9.7 7.3 4.9 C12.1 1.2 15.8 4.9 17.0 8.5 C18.2 4.9 21.9 1.2 26.7 4.9 C32.8 9.7 31.6 18.2 17.0 29.1 Z" stroke="#edb6c6" stroke-width="2.8"/></svg></div>
 <div class="doodle side" style="right:-260px;top:610px;width:22px;height:20px;transform:rotate(12deg)"><svg viewBox="0 0 22 20"><path d="M11.0 18.9 C1.6 11.8 0.8 6.3 4.7 3.1 C7.9 0.8 10.2 3.1 11.0 5.5 C11.8 3.1 14.1 0.8 17.3 3.1 C21.2 6.3 20.4 11.8 11.0 18.9 Z" stroke="#b7d5f0" stroke-width="2.5"/></svg></div>
 <div class="doodle side" style="right:-310px;top:520px;width:20px;height:20px;transform:rotate(0deg)"><svg viewBox="0 0 20 20"><path d="M10 1 Q11 9 19 10 Q11 11 10 19 Q9 11 1 10 Q9 9 10 1 Z" stroke="#f8f7f2" stroke-width="2.2"/></svg></div>
