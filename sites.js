@@ -56,7 +56,7 @@ const GROUPS = [
     { title: '코딩 교실 통합 관리', repo: 'coding-class-manager', tag: '선생님용', desc: '반·학생·수업을 한곳에서 관리', icon: 'grid' },
     { title: '게임 공작소 검토실', repo: 'game-workshop', url: BASE + 'game-workshop/teacher.html', tag: '선생님용', desc: '학생 기획서와 수정 요청을 항목별로 검토하고, 만든 게임을 등록하기', icon: 'pencil' },
     { title: '3D 세상 모아보기', repo: 'world-maker', url: BASE + 'world-maker/teacher.html', tag: '선생님용', desc: '학생이 보낸 3D 세상 사진과 4컷 동화를 모아 보고, 잘한 작품을 추천 작품으로 옮기기', icon: 'globe' },
-    { title: '2027 창체 코딩 스케줄러', repo: 'coding-schedule', tag: '선생님용', desc: '창체 코딩 수업 일정 짜기', icon: 'calendar' },
+    { title: '2027 창체 코딩 스케줄러', repo: 'coding-schedule/v2', tag: '선생님용', desc: '창체 코딩 수업 일정 짜기', icon: 'calendar' },
   ]},
 ];
 
