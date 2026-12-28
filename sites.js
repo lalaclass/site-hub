@@ -25,6 +25,9 @@ const S = {
 };
 const GROUPS = [
   // 창체
+  { part: 'chang', k: '#b7d5f0', name: '수업 일정', note: '', sites: [
+    { title: '2027 창체 코딩 스케줄러', repo: 'coding-schedule/v2', tag: '선생님용', desc: '창체 코딩 수업 일정 짜기', icon: 'calendar' },
+  ]},
   { part: 'chang', k: '#cdbfe8', name: 'AI 수업', note: '5~6학년', sites: [
     { title: '신나는 AI 코딩 캠프', repo: 'AI_Class', tag: '5학년 수업', desc: '8차시 AI 캠프 — 클린봇·모럴 머신·미래 직업 번역기 등 차시별 활동', icon: 'spark' },
     { title: 'AI 디지털 리터러시', repo: 'AI_literacy', tag: '6학년 수업', desc: 'AI·디지털 세상을 바르게 쓰는 법 수업', icon: 'book' },
@@ -53,7 +56,6 @@ const GROUPS = [
   ]},
   // 선생님 — 관리 도구만
   { part: 'teacher', k: '#b7d5f0', name: '관리', note: '', sites: [
-    { title: '2027 창체 코딩 스케줄러', repo: 'coding-schedule/v2', tag: '선생님용', desc: '창체 코딩 수업 일정 짜기', icon: 'calendar' },
     { title: '코딩 교실 통합 관리', repo: 'coding-class-manager', tag: '선생님용', desc: '반·학생·수업을 한곳에서 관리', icon: 'grid' },
     { title: '게임 공작소 검토실', repo: 'game-workshop', url: BASE + 'game-workshop/teacher.html', tag: '선생님용', desc: '학생 기획서와 수정 요청을 항목별로 검토하고, 만든 게임을 등록하기', icon: 'pencil' },
     { title: '3D 세상 모아보기', repo: 'world-maker', url: BASE + 'world-maker/teacher.html', tag: '선생님용', desc: '학생이 보낸 3D 세상 사진과 4컷 동화를 모아 보고, 잘한 작품을 추천 작품으로 옮기기', icon: 'globe' },
